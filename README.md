@@ -11,6 +11,10 @@ Open to internships, remote or in Nepal.
 
 **Digital Sherpa**: a four-member team project for KUHackfest 2025, a tourism platform for Nepal. I designed and built the social feed in the [mobile app](https://github.com/Digital-Sherpa/Digital_Sherpa_Mobile), and an [admin dashboard prototype](https://github.com/pawan-codess/digital-sherpa-cms) for trails and bookings. React Native, Next.js.
 
+<img src="docs/digital-sherpa-feed.png" alt="Community feed screen" width="240"> <img src="docs/digital-sherpa-home.png" alt="Home screen" width="240">
+
+The community feed (my part) and the app's home screen, shown with sample data.
+
 **ROVER**: a final-year team project, a tabletop companion robot. My part is the AI brain: speech-to-text, text-to-speech, wake word detection and some offline handling. Python.
 
 Contact: pawandahal422@gmail.com
