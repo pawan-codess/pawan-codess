@@ -1,7 +1,6 @@
 # Pawan Dahal
 
-4th-year Computer Engineering student at Kathmandu Engineering College, Nepal.
-Open to internships, remote or in Nepal.
+4th-year Computer Engineering student at Kathmandu Engineering College, Nepal. I work on apps and AI, from an offline expense splitter for treks to the voice side of a companion robot. Open to internships, remote or in Nepal.
 
 ## Projects
 
