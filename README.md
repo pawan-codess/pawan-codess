@@ -9,6 +9,8 @@ Open to internships, remote or in Nepal.
 
 **[VisionNav](https://github.com/Nirdesh12/VisionNav)**: a four-person minor project, an iPhone app that helps visually impaired people get around using the camera and LiDAR. My part: UI/UX design, training the stair and tactile paving detection model, and the documentation. Swift, ARKit, CoreML.
 
+**Digital Sherpa**: a team tourism project for Nepal. I designed and built the social feed in the [mobile app](https://github.com/Digital-Sherpa/Digital_Sherpa_Mobile), and an [admin dashboard prototype](https://github.com/pawan-codess/digital-sherpa-cms) for trails and bookings. React Native, Next.js.
+
 **ROVER**: a final-year team project, a tabletop companion robot. My part is the AI brain: speech-to-text, text-to-speech, wake word detection and some offline handling. Python.
 
 Contact: pawandahal422@gmail.com
